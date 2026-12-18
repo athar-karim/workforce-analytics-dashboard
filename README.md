@@ -37,6 +37,17 @@ HR teams rebuild the same headcount and turnover slides every month by hand, and
 
 **Screens in the Demo:** Overview · Demographics · Teams · Hiring Snapshot · New-Joiner Feedback · Annual Survey
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Headcount** | Headcount, including year-end headcount by region back to 2019, compared with last year. |
+| **Joiners, Leavers and Net Hire** | Joiners and leavers by month and the resulting net hire. |
+| **Annualised Turnover** | Turnover on an annualised basis, with monthly turnover by segment against a target band. |
+| **Offer Acceptance Rate** | Offers accepted and joined divided by offers extended, overall and by year. |
+| **New-Joiner Net Score** | Feedback score from new joiners at 30, 60 and 90 days. |
+| **Survey Net Satisfaction** | Net satisfaction from the annual survey, overall and by theme, with participation. |
+
 ## How It Works
 
 ```text
